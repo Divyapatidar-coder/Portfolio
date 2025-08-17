@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+#about{
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    gap:20px;
+     border-bottom:1px solid rgb(66, 65, 65);
+ 
+}
+
+.leftabout{
+    width:50%;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+ 
+}
+.leftabout img{
+    width:500px;
+    height:auto;
+    border-radius:20px;
+    margin-top: -20px;
+    mix-blend-mode:overlay;
+}
+.rightabout{
+    width:50%;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:center;
+    color: white;
+    /* background-color: rgb(255, 0, 43); */
+    padding:100px 50px;
+   
+    
+    
+}
+.rightabout .about-heading{
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+.rightabout .about-content{
+    font-size: 16px;
+    line-height:1.8;
+}
